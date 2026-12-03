@@ -8,9 +8,9 @@
   "license": "GDS",
   "dependencies": {
     "@aws-lambda-powertools/parameters": "^2.37.0",
-    "@aws-sdk/client-dynamodb": "^3.1179.0",
-    "@aws-sdk/client-ssm": "^3.1179.0",
-    "@aws-sdk/lib-dynamodb": "^3.1173.0",
+    "@aws-sdk/client-dynamodb": "^3.1180.0",
+    "@aws-sdk/client-ssm": "^3.1180.0",
+    "@aws-sdk/lib-dynamodb": "^3.1180.0",
     "esbuild": "0.28.1",
     "jose": "^6.2.1",
     "uuid": "^14.0.3"
