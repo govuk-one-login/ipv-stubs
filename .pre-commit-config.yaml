@@ -52,7 +52,7 @@ repos:
         files: ^(?!\..*).*/template\.(json|yml|yaml)$
 
   - repo: https://github.com/bridgecrewio/checkov.git
-    rev: '3.4.12'
+    rev: '3.4.14'
     hooks:
       - id: checkov_diff
         args:
