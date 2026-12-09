@@ -2,7 +2,6 @@ Lime:
   - changed-files:
       - any-glob-to-any-file:
         - 'di-ipv-core-stub/**'
-        - 'experian-fraud-stub/**'
 
 Orange:
   - changed-files:
