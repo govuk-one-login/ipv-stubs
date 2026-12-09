@@ -105,7 +105,8 @@ public class JwtBuilder {
                         .claim("govuk_signin_journey_id", signInJourneyId)
                         .claim("email_address", userEmailAddress)
                         .claim("vtr", vtr)
-                        .claim("scope", scope.toString());
+                        .claim("scope", scope.toString())
+                        .claim("update_identity", updateIdentity);
         return claimSetBuilder.build();
     }
 
