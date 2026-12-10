@@ -9,7 +9,6 @@
 /di-ipv-queue-stub/ @govuk-one-login/core-team
 /di-ipv-sis-stub/ @govuk-one-login/core-team
 /di-ipv-ticf-stub/ @govuk-one-login/core-team
-/experian-fraud-stub/ @govuk-one-login/cri-lime-team
 /update-ecs-env-vars/ @govuk-one-login/reliability-engineering-x
 
 # Github workflows

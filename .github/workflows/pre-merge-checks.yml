@@ -122,11 +122,6 @@ jobs:
         working-directory: ./di-ipv-evcs-stub/lambdas
         run: npm run test
 
-  test-experian-fraud-stub:
-    uses: ./.github/workflows/test-java-project.yml
-    with:
-      folder: 'experian-fraud-stub'
-
   test-orchestrator-stub:
     uses: ./.github/workflows/test-java-project.yml
     with:
