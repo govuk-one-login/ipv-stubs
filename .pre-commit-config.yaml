@@ -46,7 +46,7 @@ repos:
         verbose: true
 
   - repo: https://github.com/aws-cloudformation/cfn-python-lint
-    rev: v1.61.0
+    rev: v1.63.0
     hooks:
       - id: cfn-python-lint
         files: ^(?!\..*).*/template\.(json|yml|yaml)$
