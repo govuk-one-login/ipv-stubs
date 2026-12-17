@@ -41,7 +41,7 @@ dependencies {
 			"io.javalin:javalin-rendering-mustache:7.3.0",
 			"com.github.spullara.mustache.java:compiler:0.9.14",
 			"com.nimbusds:oauth2-oidc-sdk:11.39.1",
-			"com.fasterxml.jackson.core:jackson-core:2.23.0",
+			"com.fasterxml.jackson.core:jackson-core:2.23.1",
 			"com.fasterxml.jackson.core:jackson-databind:2.23.0",
 			"com.fasterxml.jackson.core:jackson-annotations:2.23",
 			"com.google.code.gson:gson:2.15.0",
